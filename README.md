@@ -1,6 +1,9 @@
 Discord server : 
+
 https://discord.com/invite/7sZwNGMAXV
+
 If you have any suggestions or issues let me know
+
 > **Note:** The cheat is still in beta so it may include bugs/issues
 
 
@@ -56,5 +59,7 @@ A free cheat menu for **Zenless Zone Zero (`v3.4.0`)**.
 ---
 website
 https://seton-zzz.pages.dev
+
 > **Warning:** Do not abuse it in endgames (such as scoring very high or getting on the leaderboard), as it can get your account flagged or even banned
+
 > **Note:** Antivirus tools may flag injectors (`launcher.exe` / `Seton-zzz.dll`) as false positives due to manual mapping. Exclude the extracted folder if blocked.
